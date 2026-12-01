@@ -14,7 +14,7 @@
   "dependencies": {
     "concat-stream": "~1.5.2",
     "hyperquest": "~2.1.2",
-    "tar": "~7.5.3"
+    "tar": "~8.0.0"
   },
   "devDependencies": {
     "tap": "^21.1.3"
